@@ -1,0 +1,936 @@
+<?xml version = "1.0" encoding="UTF-8" standalone="yes"?>
+<VFPData xml:space="preserve">
+	<xsd:schema id="VFPData" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+		<xsd:element name="VFPData" msdata:IsDataSet="true">
+			<xsd:complexType>
+				<xsd:choice maxOccurs="unbounded">
+					<xsd:element name="c_trktrm" minOccurs="0" maxOccurs="unbounded">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="thang">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:string">
+											<xsd:maxLength value="4"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="kdjendok">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:string">
+											<xsd:maxLength value="2"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="kdsatker">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:string">
+											<xsd:maxLength value="6"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="kddept">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:string">
+											<xsd:maxLength value="3"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="kdunit">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:string">
+											<xsd:maxLength value="2"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="kdprogram">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:string">
+											<xsd:maxLength value="2"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="kdgiat">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:string">
+											<xsd:maxLength value="4"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="kddekon">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:string">
+											<xsd:maxLength value="1"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="rphpagu">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:decimal">
+											<xsd:totalDigits value="15"/>
+											<xsd:fractionDigits value="0"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="kdtrktrm">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:string">
+											<xsd:maxLength value="1"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="jnsbelanja">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:string">
+											<xsd:maxLength value="6"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="jml01">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:decimal">
+											<xsd:totalDigits value="15"/>
+											<xsd:fractionDigits value="0"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="jml02">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:decimal">
+											<xsd:totalDigits value="15"/>
+											<xsd:fractionDigits value="0"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="jml03">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:decimal">
+											<xsd:totalDigits value="15"/>
+											<xsd:fractionDigits value="0"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="jml04">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:decimal">
+											<xsd:totalDigits value="15"/>
+											<xsd:fractionDigits value="0"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="jml05">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:decimal">
+											<xsd:totalDigits value="15"/>
+											<xsd:fractionDigits value="0"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="jml06">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:decimal">
+											<xsd:totalDigits value="15"/>
+											<xsd:fractionDigits value="0"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="jml07">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:decimal">
+											<xsd:totalDigits value="15"/>
+											<xsd:fractionDigits value="0"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="jml08">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:decimal">
+											<xsd:totalDigits value="15"/>
+											<xsd:fractionDigits value="0"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="jml09">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:decimal">
+											<xsd:totalDigits value="15"/>
+											<xsd:fractionDigits value="0"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="jml10">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:decimal">
+											<xsd:totalDigits value="15"/>
+											<xsd:fractionDigits value="0"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="jml11">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:decimal">
+											<xsd:totalDigits value="15"/>
+											<xsd:fractionDigits value="0"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="jml12">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:decimal">
+											<xsd:totalDigits value="15"/>
+											<xsd:fractionDigits value="0"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="persen01">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:decimal">
+											<xsd:totalDigits value="5"/>
+											<xsd:fractionDigits value="2"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="persen02">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:decimal">
+											<xsd:totalDigits value="5"/>
+											<xsd:fractionDigits value="2"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="persen03">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:decimal">
+											<xsd:totalDigits value="5"/>
+											<xsd:fractionDigits value="2"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="persen04">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:decimal">
+											<xsd:totalDigits value="5"/>
+											<xsd:fractionDigits value="2"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="persen05">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:decimal">
+											<xsd:totalDigits value="5"/>
+											<xsd:fractionDigits value="2"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="persen06">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:decimal">
+											<xsd:totalDigits value="5"/>
+											<xsd:fractionDigits value="2"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="persen07">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:decimal">
+											<xsd:totalDigits value="5"/>
+											<xsd:fractionDigits value="2"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="persen08">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:decimal">
+											<xsd:totalDigits value="5"/>
+											<xsd:fractionDigits value="2"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="persen09">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:decimal">
+											<xsd:totalDigits value="5"/>
+											<xsd:fractionDigits value="2"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="persen10">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:decimal">
+											<xsd:totalDigits value="5"/>
+											<xsd:fractionDigits value="2"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="persen11">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:decimal">
+											<xsd:totalDigits value="5"/>
+											<xsd:fractionDigits value="2"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="persen12">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:decimal">
+											<xsd:totalDigits value="5"/>
+											<xsd:fractionDigits value="2"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="chk01">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:decimal">
+											<xsd:totalDigits value="1"/>
+											<xsd:fractionDigits value="0"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="chk02">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:decimal">
+											<xsd:totalDigits value="1"/>
+											<xsd:fractionDigits value="0"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="chk03">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:decimal">
+											<xsd:totalDigits value="1"/>
+											<xsd:fractionDigits value="0"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="chk04">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:decimal">
+											<xsd:totalDigits value="1"/>
+											<xsd:fractionDigits value="0"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="chk05">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:decimal">
+											<xsd:totalDigits value="1"/>
+											<xsd:fractionDigits value="0"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="chk06">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:decimal">
+											<xsd:totalDigits value="1"/>
+											<xsd:fractionDigits value="0"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="chk07">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:decimal">
+											<xsd:totalDigits value="1"/>
+											<xsd:fractionDigits value="0"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="chk08">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:decimal">
+											<xsd:totalDigits value="1"/>
+											<xsd:fractionDigits value="0"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="chk09">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:decimal">
+											<xsd:totalDigits value="1"/>
+											<xsd:fractionDigits value="0"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="chk10">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:decimal">
+											<xsd:totalDigits value="1"/>
+											<xsd:fractionDigits value="0"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="chk11">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:decimal">
+											<xsd:totalDigits value="1"/>
+											<xsd:fractionDigits value="0"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="chk12">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:decimal">
+											<xsd:totalDigits value="1"/>
+											<xsd:fractionDigits value="0"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="chkjmltrk">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:decimal">
+											<xsd:totalDigits value="1"/>
+											<xsd:fractionDigits value="0"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="chkpersen">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:decimal">
+											<xsd:totalDigits value="1"/>
+											<xsd:fractionDigits value="0"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="chkrata2">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:decimal">
+											<xsd:totalDigits value="1"/>
+											<xsd:fractionDigits value="0"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="chkrata2gj">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:decimal">
+											<xsd:totalDigits value="1"/>
+											<xsd:fractionDigits value="0"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="kdlokasi">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:string">
+											<xsd:maxLength value="2"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+							</xsd:sequence>
+						</xsd:complexType>
+					</xsd:element>
+				</xsd:choice>
+				<xsd:anyAttribute namespace="http://www.w3.org/XML/1998/namespace" processContents="lax"/>
+			</xsd:complexType>
+		</xsd:element>
+	</xsd:schema>
+	<c_trktrm>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>DK</kdprogram>
+		<kdgiat>7732</kdgiat>
+		<kddekon>2</kddekon>
+		<rphpagu>11592665000</rphpagu>
+		<kdtrktrm>2</kdtrktrm>
+		<jnsbelanja>53</jnsbelanja>
+		<jml01>0</jml01>
+		<jml02>0</jml02>
+		<jml03>0</jml03>
+		<jml04>0</jml04>
+		<jml05>0</jml05>
+		<jml06>0</jml06>
+		<jml07>0</jml07>
+		<jml08>595795228</jml08>
+		<jml09>0</jml09>
+		<jml10>9396869772</jml10>
+		<jml11>0</jml11>
+		<jml12>1600000000</jml12>
+		<persen01>0</persen01>
+		<persen02>0</persen02>
+		<persen03>0</persen03>
+		<persen04>0</persen04>
+		<persen05>0</persen05>
+		<persen06>0</persen06>
+		<persen07>0</persen07>
+		<persen08>5.14</persen08>
+		<persen09>0</persen09>
+		<persen10>81.06</persen10>
+		<persen11>0</persen11>
+		<persen12>13.8</persen12>
+		<chk01>0</chk01>
+		<chk02>0</chk02>
+		<chk03>0</chk03>
+		<chk04>0</chk04>
+		<chk05>0</chk05>
+		<chk06>0</chk06>
+		<chk07>0</chk07>
+		<chk08>1</chk08>
+		<chk09>0</chk09>
+		<chk10>1</chk10>
+		<chk11>0</chk11>
+		<chk12>1</chk12>
+		<chkjmltrk>0</chkjmltrk>
+		<chkpersen>0</chkpersen>
+		<chkrata2>0</chkrata2>
+		<chkrata2gj>0</chkrata2gj>
+		<kdlokasi></kdlokasi>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_trktrm>
+	<c_trktrm>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>DK</kdprogram>
+		<kdgiat>7732</kdgiat>
+		<kddekon>2</kddekon>
+		<rphpagu>28407335000</rphpagu>
+		<kdtrktrm>2</kdtrktrm>
+		<jnsbelanja>52</jnsbelanja>
+		<jml01>324045637</jml01>
+		<jml02>683423171</jml02>
+		<jml03>1464768093</jml03>
+		<jml04>2925369731</jml04>
+		<jml05>2393637078</jml05>
+		<jml06>1995626205</jml06>
+		<jml07>2100915484</jml07>
+		<jml08>2129190466</jml08>
+		<jml09>4198640387</jml09>
+		<jml10>3689206457</jml10>
+		<jml11>3298397647</jml11>
+		<jml12>3204114644</jml12>
+		<persen01>1.14</persen01>
+		<persen02>2.41</persen02>
+		<persen03>5.16</persen03>
+		<persen04>10.3</persen04>
+		<persen05>8.43</persen05>
+		<persen06>7.03</persen06>
+		<persen07>7.4</persen07>
+		<persen08>7.5</persen08>
+		<persen09>14.78</persen09>
+		<persen10>12.99</persen10>
+		<persen11>11.61</persen11>
+		<persen12>11.28</persen12>
+		<chk01>1</chk01>
+		<chk02>1</chk02>
+		<chk03>1</chk03>
+		<chk04>1</chk04>
+		<chk05>1</chk05>
+		<chk06>1</chk06>
+		<chk07>1</chk07>
+		<chk08>1</chk08>
+		<chk09>1</chk09>
+		<chk10>1</chk10>
+		<chk11>1</chk11>
+		<chk12>1</chk12>
+		<chkjmltrk>0</chkjmltrk>
+		<chkpersen>0</chkpersen>
+		<chkrata2>0</chkrata2>
+		<chkrata2gj>0</chkrata2gj>
+		<kdlokasi></kdlokasi>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_trktrm>
+	<c_trktrm>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>DK</kdprogram>
+		<kdgiat>7731</kdgiat>
+		<kddekon>2</kddekon>
+		<rphpagu>13279780000</rphpagu>
+		<kdtrktrm>1</kdtrktrm>
+		<jnsbelanja>52</jnsbelanja>
+		<jml01>350000000</jml01>
+		<jml02>914970200</jml02>
+		<jml03>1378470200</jml03>
+		<jml04>914970200</jml04>
+		<jml05>914970200</jml05>
+		<jml06>1166440400</jml06>
+		<jml07>1196080400</jml07>
+		<jml08>1196080400</jml08>
+		<jml09>1399020800</jml09>
+		<jml10>1399020800</jml10>
+		<jml11>1196080400</jml11>
+		<jml12>1253676000</jml12>
+		<persen01>2.64</persen01>
+		<persen02>6.89</persen02>
+		<persen03>10.38</persen03>
+		<persen04>6.89</persen04>
+		<persen05>6.89</persen05>
+		<persen06>8.78</persen06>
+		<persen07>9.01</persen07>
+		<persen08>9.01</persen08>
+		<persen09>10.53</persen09>
+		<persen10>10.53</persen10>
+		<persen11>9.01</persen11>
+		<persen12>9.44</persen12>
+		<chk01>1</chk01>
+		<chk02>1</chk02>
+		<chk03>1</chk03>
+		<chk04>1</chk04>
+		<chk05>1</chk05>
+		<chk06>1</chk06>
+		<chk07>1</chk07>
+		<chk08>1</chk08>
+		<chk09>1</chk09>
+		<chk10>1</chk10>
+		<chk11>1</chk11>
+		<chk12>1</chk12>
+		<chkjmltrk>0</chkjmltrk>
+		<chkpersen>0</chkpersen>
+		<chkrata2>0</chkrata2>
+		<chkrata2gj>0</chkrata2gj>
+		<kdlokasi></kdlokasi>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_trktrm>
+	<c_trktrm>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>WA</kdprogram>
+		<kdgiat>7734</kdgiat>
+		<kddekon>2</kddekon>
+		<rphpagu>9202145000</rphpagu>
+		<kdtrktrm>1</kdtrktrm>
+		<jnsbelanja>52</jnsbelanja>
+		<jml01>64809694</jml01>
+		<jml02>388624781</jml02>
+		<jml03>672023765</jml03>
+		<jml04>699524609</jml04>
+		<jml05>777249567</jml05>
+		<jml06>787249567</jml06>
+		<jml07>777249567</jml07>
+		<jml08>777249567</jml08>
+		<jml09>777249567</jml09>
+		<jml10>653205007</jml10>
+		<jml11>1236564110</jml11>
+		<jml12>1591145199</jml12>
+		<persen01>0.7</persen01>
+		<persen02>4.22</persen02>
+		<persen03>7.3</persen03>
+		<persen04>7.6</persen04>
+		<persen05>8.45</persen05>
+		<persen06>8.56</persen06>
+		<persen07>8.45</persen07>
+		<persen08>8.45</persen08>
+		<persen09>8.45</persen09>
+		<persen10>7.1</persen10>
+		<persen11>13.44</persen11>
+		<persen12>17.29</persen12>
+		<chk01>1</chk01>
+		<chk02>1</chk02>
+		<chk03>1</chk03>
+		<chk04>1</chk04>
+		<chk05>1</chk05>
+		<chk06>1</chk06>
+		<chk07>1</chk07>
+		<chk08>1</chk08>
+		<chk09>1</chk09>
+		<chk10>1</chk10>
+		<chk11>1</chk11>
+		<chk12>1</chk12>
+		<chkjmltrk>0</chkjmltrk>
+		<chkpersen>0</chkpersen>
+		<chkrata2>0</chkrata2>
+		<chkrata2gj>0</chkrata2gj>
+		<kdlokasi></kdlokasi>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_trktrm>
+	<c_trktrm>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>WA</kdprogram>
+		<kdgiat>7734</kdgiat>
+		<kddekon>2</kddekon>
+		<rphpagu>59553139000</rphpagu>
+		<kdtrktrm>1</kdtrktrm>
+		<jnsbelanja>51</jnsbelanja>
+		<jml01>2764200134</jml01>
+		<jml02>4380812624</jml02>
+		<jml03>8380812624</jml03>
+		<jml04>4380812624</jml04>
+		<jml05>4380812624</jml05>
+		<jml06>8380812624</jml06>
+		<jml07>4380812624</jml07>
+		<jml08>4380812624</jml08>
+		<jml09>4380812624</jml09>
+		<jml10>4380812624</jml10>
+		<jml11>4380812624</jml11>
+		<jml12>4980812626</jml12>
+		<persen01>4.64</persen01>
+		<persen02>7.36</persen02>
+		<persen03>14.07</persen03>
+		<persen04>7.36</persen04>
+		<persen05>7.36</persen05>
+		<persen06>14.07</persen06>
+		<persen07>7.36</persen07>
+		<persen08>7.36</persen08>
+		<persen09>7.36</persen09>
+		<persen10>7.36</persen10>
+		<persen11>7.36</persen11>
+		<persen12>8.36</persen12>
+		<chk01>1</chk01>
+		<chk02>1</chk02>
+		<chk03>1</chk03>
+		<chk04>1</chk04>
+		<chk05>1</chk05>
+		<chk06>1</chk06>
+		<chk07>1</chk07>
+		<chk08>1</chk08>
+		<chk09>1</chk09>
+		<chk10>1</chk10>
+		<chk11>1</chk11>
+		<chk12>1</chk12>
+		<chkjmltrk>0</chkjmltrk>
+		<chkpersen>0</chkpersen>
+		<chkrata2>0</chkrata2>
+		<chkrata2gj>0</chkrata2gj>
+		<kdlokasi></kdlokasi>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_trktrm>
+	<c_trktrm>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>DK</kdprogram>
+		<kdgiat>7732</kdgiat>
+		<kddekon>2</kddekon>
+		<rphpagu>38000000000</rphpagu>
+		<kdtrktrm>8</kdtrktrm>
+		<jnsbelanja>424112</jnsbelanja>
+		<jml01>2000000000</jml01>
+		<jml02>14000000000</jml02>
+		<jml03>0</jml03>
+		<jml04>0</jml04>
+		<jml05>0</jml05>
+		<jml06>0</jml06>
+		<jml07>2000000000</jml07>
+		<jml08>16000000000</jml08>
+		<jml09>4000000000</jml09>
+		<jml10>0</jml10>
+		<jml11>0</jml11>
+		<jml12>0</jml12>
+		<persen01>5.26</persen01>
+		<persen02>36.84</persen02>
+		<persen03>0</persen03>
+		<persen04>0</persen04>
+		<persen05>0</persen05>
+		<persen06>0</persen06>
+		<persen07>5.26</persen07>
+		<persen08>42.11</persen08>
+		<persen09>10.53</persen09>
+		<persen10>0</persen10>
+		<persen11>0</persen11>
+		<persen12>0</persen12>
+		<chk01>1</chk01>
+		<chk02>1</chk02>
+		<chk03>0</chk03>
+		<chk04>0</chk04>
+		<chk05>0</chk05>
+		<chk06>0</chk06>
+		<chk07>1</chk07>
+		<chk08>1</chk08>
+		<chk09>1</chk09>
+		<chk10>0</chk10>
+		<chk11>0</chk11>
+		<chk12>0</chk12>
+		<chkjmltrk>0</chkjmltrk>
+		<chkpersen>0</chkpersen>
+		<chkrata2>0</chkrata2>
+		<chkrata2gj>0</chkrata2gj>
+		<kdlokasi></kdlokasi>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_trktrm>
+	<c_trktrm>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>DK</kdprogram>
+		<kdgiat>7732</kdgiat>
+		<kddekon>2</kddekon>
+		<rphpagu>1000000000</rphpagu>
+		<kdtrktrm>8</kdtrktrm>
+		<jnsbelanja>424119</jnsbelanja>
+		<jml01>83333000</jml01>
+		<jml02>83333000</jml02>
+		<jml03>83333000</jml03>
+		<jml04>83333000</jml04>
+		<jml05>83333000</jml05>
+		<jml06>83333000</jml06>
+		<jml07>83333000</jml07>
+		<jml08>83333000</jml08>
+		<jml09>83333000</jml09>
+		<jml10>83333000</jml10>
+		<jml11>83333000</jml11>
+		<jml12>83337000</jml12>
+		<persen01>8.33</persen01>
+		<persen02>8.33</persen02>
+		<persen03>8.33</persen03>
+		<persen04>8.33</persen04>
+		<persen05>8.33</persen05>
+		<persen06>8.33</persen06>
+		<persen07>8.33</persen07>
+		<persen08>8.33</persen08>
+		<persen09>8.33</persen09>
+		<persen10>8.33</persen10>
+		<persen11>8.33</persen11>
+		<persen12>8.33</persen12>
+		<chk01>1</chk01>
+		<chk02>1</chk02>
+		<chk03>1</chk03>
+		<chk04>1</chk04>
+		<chk05>1</chk05>
+		<chk06>1</chk06>
+		<chk07>1</chk07>
+		<chk08>1</chk08>
+		<chk09>1</chk09>
+		<chk10>1</chk10>
+		<chk11>1</chk11>
+		<chk12>1</chk12>
+		<chkjmltrk>0</chkjmltrk>
+		<chkpersen>0</chkpersen>
+		<chkrata2>0</chkrata2>
+		<chkrata2gj>0</chkrata2gj>
+		<kdlokasi></kdlokasi>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_trktrm>
+	<c_trktrm>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>DK</kdprogram>
+		<kdgiat>7732</kdgiat>
+		<kddekon>2</kddekon>
+		<rphpagu>500000000</rphpagu>
+		<kdtrktrm>8</kdtrktrm>
+		<jnsbelanja>424911</jnsbelanja>
+		<jml01>41666000</jml01>
+		<jml02>41666000</jml02>
+		<jml03>41666000</jml03>
+		<jml04>41666000</jml04>
+		<jml05>41666000</jml05>
+		<jml06>41666000</jml06>
+		<jml07>41666000</jml07>
+		<jml08>41666000</jml08>
+		<jml09>41666000</jml09>
+		<jml10>41666000</jml10>
+		<jml11>41666000</jml11>
+		<jml12>41674000</jml12>
+		<persen01>8.33</persen01>
+		<persen02>8.33</persen02>
+		<persen03>8.33</persen03>
+		<persen04>8.33</persen04>
+		<persen05>8.33</persen05>
+		<persen06>8.33</persen06>
+		<persen07>8.33</persen07>
+		<persen08>8.33</persen08>
+		<persen09>8.33</persen09>
+		<persen10>8.33</persen10>
+		<persen11>8.33</persen11>
+		<persen12>8.33</persen12>
+		<chk01>1</chk01>
+		<chk02>1</chk02>
+		<chk03>1</chk03>
+		<chk04>1</chk04>
+		<chk05>1</chk05>
+		<chk06>1</chk06>
+		<chk07>1</chk07>
+		<chk08>1</chk08>
+		<chk09>1</chk09>
+		<chk10>1</chk10>
+		<chk11>1</chk11>
+		<chk12>1</chk12>
+		<chkjmltrk>0</chkjmltrk>
+		<chkpersen>0</chkpersen>
+		<chkrata2>0</chkrata2>
+		<chkrata2gj>0</chkrata2gj>
+		<kdlokasi></kdlokasi>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_trktrm>
+	<c_trktrm>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>DK</kdprogram>
+		<kdgiat>7732</kdgiat>
+		<kddekon>2</kddekon>
+		<rphpagu>500000000</rphpagu>
+		<kdtrktrm>8</kdtrktrm>
+		<jnsbelanja>424922</jnsbelanja>
+		<jml01>41666000</jml01>
+		<jml02>41666000</jml02>
+		<jml03>41666000</jml03>
+		<jml04>41666000</jml04>
+		<jml05>41666000</jml05>
+		<jml06>41666000</jml06>
+		<jml07>41666000</jml07>
+		<jml08>41666000</jml08>
+		<jml09>41666000</jml09>
+		<jml10>41666000</jml10>
+		<jml11>41666000</jml11>
+		<jml12>41674000</jml12>
+		<persen01>8.33</persen01>
+		<persen02>8.33</persen02>
+		<persen03>8.33</persen03>
+		<persen04>8.33</persen04>
+		<persen05>8.33</persen05>
+		<persen06>8.33</persen06>
+		<persen07>8.33</persen07>
+		<persen08>8.33</persen08>
+		<persen09>8.33</persen09>
+		<persen10>8.33</persen10>
+		<persen11>8.33</persen11>
+		<persen12>8.33</persen12>
+		<chk01>1</chk01>
+		<chk02>1</chk02>
+		<chk03>1</chk03>
+		<chk04>1</chk04>
+		<chk05>1</chk05>
+		<chk06>1</chk06>
+		<chk07>1</chk07>
+		<chk08>1</chk08>
+		<chk09>1</chk09>
+		<chk10>1</chk10>
+		<chk11>1</chk11>
+		<chk12>1</chk12>
+		<chkjmltrk>0</chkjmltrk>
+		<chkpersen>0</chkpersen>
+		<chkrata2>0</chkrata2>
+		<chkrata2gj>0</chkrata2gj>
+		<kdlokasi></kdlokasi>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_trktrm>
+</VFPData>

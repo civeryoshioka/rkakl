@@ -1,0 +1,1264 @@
+<?xml version = "1.0" encoding="UTF-8" standalone="yes"?>
+<VFPData xml:space="preserve">
+	<xsd:schema id="VFPData" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+		<xsd:element name="VFPData" msdata:IsDataSet="true">
+			<xsd:complexType>
+				<xsd:choice maxOccurs="unbounded">
+					<xsd:element name="c_skmpnen" minOccurs="0" maxOccurs="unbounded">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="thang">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:string">
+											<xsd:maxLength value="4"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="kdjendok">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:string">
+											<xsd:maxLength value="2"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="kdsatker">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:string">
+											<xsd:maxLength value="6"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="kddept">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:string">
+											<xsd:maxLength value="3"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="kdunit">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:string">
+											<xsd:maxLength value="2"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="kdprogram">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:string">
+											<xsd:maxLength value="2"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="kdgiat">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:string">
+											<xsd:maxLength value="4"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="kdoutput">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:string">
+											<xsd:maxLength value="3"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="kdlokasi">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:string">
+											<xsd:maxLength value="2"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="kdkabkota">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:string">
+											<xsd:maxLength value="2"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="kddekon">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:string">
+											<xsd:maxLength value="1"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="kdsoutput">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:string">
+											<xsd:maxLength value="3"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="kdkmpnen">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:string">
+											<xsd:maxLength value="3"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="kdskmpnen">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:string">
+											<xsd:maxLength value="2"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="urskmpnen">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:string">
+											<xsd:maxLength value="200"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+								<xsd:element name="kdib">
+									<xsd:simpleType>
+										<xsd:restriction base="xsd:string">
+											<xsd:maxLength value="2"/>
+										</xsd:restriction>
+									</xsd:simpleType>
+								</xsd:element>
+							</xsd:sequence>
+						</xsd:complexType>
+					</xsd:element>
+				</xsd:choice>
+				<xsd:anyAttribute namespace="http://www.w3.org/XML/1998/namespace" processContents="lax"/>
+			</xsd:complexType>
+		</xsd:element>
+	</xsd:schema>
+	<c_skmpnen>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>DK</kdprogram>
+		<kdgiat>7731</kdgiat>
+		<kdoutput>BEI</kdoutput>
+		<kdlokasi>05</kdlokasi>
+		<kdkabkota>51</kdkabkota>
+		<kddekon>2</kddekon>
+		<kdsoutput>001</kdsoutput>
+		<kdkmpnen>004</kdkmpnen>
+		<kdskmpnen> A</kdskmpnen>
+		<urskmpnen>Tenaga Dasar</urskmpnen>
+		<kdib>00</kdib>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_skmpnen>
+	<c_skmpnen>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>DK</kdprogram>
+		<kdgiat>7731</kdgiat>
+		<kdoutput>BEI</kdoutput>
+		<kdlokasi>05</kdlokasi>
+		<kdkabkota>51</kdkabkota>
+		<kddekon>2</kddekon>
+		<kdsoutput>001</kdsoutput>
+		<kdkmpnen>004</kdkmpnen>
+		<kdskmpnen> B</kdskmpnen>
+		<urskmpnen>Pemeliharaan Sarpras</urskmpnen>
+		<kdib>00</kdib>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_skmpnen>
+	<c_skmpnen>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>DK</kdprogram>
+		<kdgiat>7731</kdgiat>
+		<kdoutput>BEI</kdoutput>
+		<kdlokasi>05</kdlokasi>
+		<kdkabkota>51</kdkabkota>
+		<kddekon>2</kddekon>
+		<kdsoutput>001</kdsoutput>
+		<kdkmpnen>004</kdkmpnen>
+		<kdskmpnen> C</kdskmpnen>
+		<urskmpnen>Langganan Daya dan Jasa BOPT</urskmpnen>
+		<kdib>00</kdib>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_skmpnen>
+	<c_skmpnen>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>DK</kdprogram>
+		<kdgiat>7731</kdgiat>
+		<kdoutput>BEI</kdoutput>
+		<kdlokasi>05</kdlokasi>
+		<kdkabkota>51</kdkabkota>
+		<kddekon>2</kddekon>
+		<kdsoutput>002</kdsoutput>
+		<kdkmpnen>004</kdkmpnen>
+		<kdskmpnen> A</kdskmpnen>
+		<urskmpnen>Kegiatan Minat, Bakat dan Organisasi Mahasiswa</urskmpnen>
+		<kdib>00</kdib>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_skmpnen>
+	<c_skmpnen>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>DK</kdprogram>
+		<kdgiat>7731</kdgiat>
+		<kdoutput>BEI</kdoutput>
+		<kdlokasi>05</kdlokasi>
+		<kdkabkota>51</kdkabkota>
+		<kddekon>2</kddekon>
+		<kdsoutput>002</kdsoutput>
+		<kdkmpnen>004</kdkmpnen>
+		<kdskmpnen> B</kdskmpnen>
+		<urskmpnen>Program Pembinaan Penalaran, Kreatifitas, dan Wirausaha</urskmpnen>
+		<kdib>00</kdib>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_skmpnen>
+	<c_skmpnen>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>DK</kdprogram>
+		<kdgiat>7731</kdgiat>
+		<kdoutput>BEI</kdoutput>
+		<kdlokasi>05</kdlokasi>
+		<kdkabkota>51</kdkabkota>
+		<kddekon>2</kddekon>
+		<kdsoutput>002</kdsoutput>
+		<kdkmpnen>004</kdkmpnen>
+		<kdskmpnen> C</kdskmpnen>
+		<urskmpnen>Pengadaan Bahan Pustaka</urskmpnen>
+		<kdib>00</kdib>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_skmpnen>
+	<c_skmpnen>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>DK</kdprogram>
+		<kdgiat>7732</kdgiat>
+		<kdoutput>CAA</kdoutput>
+		<kdlokasi>05</kdlokasi>
+		<kdkabkota>51</kdkabkota>
+		<kddekon>2</kddekon>
+		<kdsoutput>002</kdsoutput>
+		<kdkmpnen>051</kdkmpnen>
+		<kdskmpnen> A</kdskmpnen>
+		<urskmpnen>Pengadaan Sarana Pendukung Perkantoran</urskmpnen>
+		<kdib>00</kdib>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_skmpnen>
+	<c_skmpnen>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>DK</kdprogram>
+		<kdgiat>7732</kdgiat>
+		<kdoutput>CAA</kdoutput>
+		<kdlokasi>05</kdlokasi>
+		<kdkabkota>51</kdkabkota>
+		<kddekon>2</kddekon>
+		<kdsoutput>002</kdsoutput>
+		<kdkmpnen>051</kdkmpnen>
+		<kdskmpnen> B</kdskmpnen>
+		<urskmpnen>Pengadaan Sarana Pendukung Perkantoran Blokir A</urskmpnen>
+		<kdib>00</kdib>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_skmpnen>
+	<c_skmpnen>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>DK</kdprogram>
+		<kdgiat>7732</kdgiat>
+		<kdoutput>CBJ</kdoutput>
+		<kdlokasi>05</kdlokasi>
+		<kdkabkota>51</kdkabkota>
+		<kddekon>2</kddekon>
+		<kdsoutput>001</kdsoutput>
+		<kdkmpnen>051</kdkmpnen>
+		<kdskmpnen> A</kdskmpnen>
+		<urskmpnen>Lanjutan Pembangunan Gedung PSDKU Sumenep</urskmpnen>
+		<kdib>00</kdib>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_skmpnen>
+	<c_skmpnen>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>DK</kdprogram>
+		<kdgiat>7732</kdgiat>
+		<kdoutput>DBA</kdoutput>
+		<kdlokasi>05</kdlokasi>
+		<kdkabkota>51</kdkabkota>
+		<kddekon>2</kddekon>
+		<kdsoutput>001</kdsoutput>
+		<kdkmpnen>051</kdkmpnen>
+		<kdskmpnen> A</kdskmpnen>
+		<urskmpnen>Pemeliharaan Sarana dan Prasarana Pembelajaran</urskmpnen>
+		<kdib>00</kdib>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_skmpnen>
+	<c_skmpnen>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>DK</kdprogram>
+		<kdgiat>7732</kdgiat>
+		<kdoutput>DBA</kdoutput>
+		<kdlokasi>05</kdlokasi>
+		<kdkabkota>51</kdkabkota>
+		<kddekon>2</kddekon>
+		<kdsoutput>001</kdsoutput>
+		<kdkmpnen>053</kdkmpnen>
+		<kdskmpnen> A</kdskmpnen>
+		<urskmpnen>Penerimaan Mahasiswa Baru</urskmpnen>
+		<kdib>00</kdib>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_skmpnen>
+	<c_skmpnen>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>DK</kdprogram>
+		<kdgiat>7732</kdgiat>
+		<kdoutput>DBA</kdoutput>
+		<kdlokasi>05</kdlokasi>
+		<kdkabkota>51</kdkabkota>
+		<kddekon>2</kddekon>
+		<kdsoutput>001</kdsoutput>
+		<kdkmpnen>053</kdkmpnen>
+		<kdskmpnen> B</kdskmpnen>
+		<urskmpnen>Kelas Reguler</urskmpnen>
+		<kdib>00</kdib>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_skmpnen>
+	<c_skmpnen>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>DK</kdprogram>
+		<kdgiat>7732</kdgiat>
+		<kdoutput>DBA</kdoutput>
+		<kdlokasi>05</kdlokasi>
+		<kdkabkota>51</kdkabkota>
+		<kddekon>2</kddekon>
+		<kdsoutput>001</kdsoutput>
+		<kdkmpnen>053</kdkmpnen>
+		<kdskmpnen> C</kdskmpnen>
+		<urskmpnen>PSDKU Lamongan</urskmpnen>
+		<kdib>00</kdib>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_skmpnen>
+	<c_skmpnen>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>DK</kdprogram>
+		<kdgiat>7732</kdgiat>
+		<kdoutput>DBA</kdoutput>
+		<kdlokasi>05</kdlokasi>
+		<kdkabkota>51</kdkabkota>
+		<kddekon>2</kddekon>
+		<kdsoutput>001</kdsoutput>
+		<kdkmpnen>053</kdkmpnen>
+		<kdskmpnen> D</kdskmpnen>
+		<urskmpnen>PSDKU Sumenep</urskmpnen>
+		<kdib>00</kdib>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_skmpnen>
+	<c_skmpnen>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>DK</kdprogram>
+		<kdgiat>7732</kdgiat>
+		<kdoutput>DBA</kdoutput>
+		<kdlokasi>05</kdlokasi>
+		<kdkabkota>51</kdkabkota>
+		<kddekon>2</kddekon>
+		<kdsoutput>001</kdsoutput>
+		<kdkmpnen>053</kdkmpnen>
+		<kdskmpnen> E</kdskmpnen>
+		<urskmpnen>Pengadaan Bahan Praktikum</urskmpnen>
+		<kdib>00</kdib>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_skmpnen>
+	<c_skmpnen>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>DK</kdprogram>
+		<kdgiat>7732</kdgiat>
+		<kdoutput>DBA</kdoutput>
+		<kdlokasi>05</kdlokasi>
+		<kdkabkota>51</kdkabkota>
+		<kddekon>2</kddekon>
+		<kdsoutput>001</kdsoutput>
+		<kdkmpnen>053</kdkmpnen>
+		<kdskmpnen> F</kdskmpnen>
+		<urskmpnen>Pemberian Beasiswa</urskmpnen>
+		<kdib>00</kdib>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_skmpnen>
+	<c_skmpnen>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>DK</kdprogram>
+		<kdgiat>7732</kdgiat>
+		<kdoutput>DBA</kdoutput>
+		<kdlokasi>05</kdlokasi>
+		<kdkabkota>51</kdkabkota>
+		<kddekon>2</kddekon>
+		<kdsoutput>001</kdsoutput>
+		<kdkmpnen>053</kdkmpnen>
+		<kdskmpnen> G</kdskmpnen>
+		<urskmpnen>Wisuda dan Yudisium</urskmpnen>
+		<kdib>00</kdib>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_skmpnen>
+	<c_skmpnen>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>DK</kdprogram>
+		<kdgiat>7732</kdgiat>
+		<kdoutput>DBA</kdoutput>
+		<kdlokasi>05</kdlokasi>
+		<kdkabkota>51</kdkabkota>
+		<kddekon>2</kddekon>
+		<kdsoutput>001</kdsoutput>
+		<kdkmpnen>053</kdkmpnen>
+		<kdskmpnen> H</kdskmpnen>
+		<urskmpnen>Honorarium Kelebihan Jam Mengajar</urskmpnen>
+		<kdib>00</kdib>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_skmpnen>
+	<c_skmpnen>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>DK</kdprogram>
+		<kdgiat>7732</kdgiat>
+		<kdoutput>DBA</kdoutput>
+		<kdlokasi>05</kdlokasi>
+		<kdkabkota>51</kdkabkota>
+		<kddekon>2</kddekon>
+		<kdsoutput>001</kdsoutput>
+		<kdkmpnen>054</kdkmpnen>
+		<kdskmpnen>AA</kdskmpnen>
+		<urskmpnen>Kuliah Umum</urskmpnen>
+		<kdib>00</kdib>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_skmpnen>
+	<c_skmpnen>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>DK</kdprogram>
+		<kdgiat>7732</kdgiat>
+		<kdoutput>DBA</kdoutput>
+		<kdlokasi>05</kdlokasi>
+		<kdkabkota>51</kdkabkota>
+		<kddekon>2</kddekon>
+		<kdsoutput>001</kdsoutput>
+		<kdkmpnen>054</kdkmpnen>
+		<kdskmpnen>AB</kdskmpnen>
+		<urskmpnen>Pengembangan Pembelajaran dan Penjaminan Mutu</urskmpnen>
+		<kdib>00</kdib>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_skmpnen>
+	<c_skmpnen>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>DK</kdprogram>
+		<kdgiat>7732</kdgiat>
+		<kdoutput>DBA</kdoutput>
+		<kdlokasi>05</kdlokasi>
+		<kdkabkota>51</kdkabkota>
+		<kddekon>2</kddekon>
+		<kdsoutput>001</kdsoutput>
+		<kdkmpnen>054</kdkmpnen>
+		<kdskmpnen>AC</kdskmpnen>
+		<urskmpnen>Kegiatan UPT Bahasa</urskmpnen>
+		<kdib>00</kdib>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_skmpnen>
+	<c_skmpnen>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>DK</kdprogram>
+		<kdgiat>7732</kdgiat>
+		<kdoutput>DBA</kdoutput>
+		<kdlokasi>05</kdlokasi>
+		<kdkabkota>51</kdkabkota>
+		<kddekon>2</kddekon>
+		<kdsoutput>001</kdsoutput>
+		<kdkmpnen>054</kdkmpnen>
+		<kdskmpnen>AD</kdskmpnen>
+		<urskmpnen>Pengembangan Mutu SDM Tenaga Pendidik</urskmpnen>
+		<kdib>00</kdib>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_skmpnen>
+	<c_skmpnen>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>DK</kdprogram>
+		<kdgiat>7732</kdgiat>
+		<kdoutput>DBA</kdoutput>
+		<kdlokasi>05</kdlokasi>
+		<kdkabkota>51</kdkabkota>
+		<kddekon>2</kddekon>
+		<kdsoutput>001</kdsoutput>
+		<kdkmpnen>054</kdkmpnen>
+		<kdskmpnen>AE</kdskmpnen>
+		<urskmpnen>Kegiatan Program Studi</urskmpnen>
+		<kdib>00</kdib>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_skmpnen>
+	<c_skmpnen>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>DK</kdprogram>
+		<kdgiat>7732</kdgiat>
+		<kdoutput>DBA</kdoutput>
+		<kdlokasi>05</kdlokasi>
+		<kdkabkota>51</kdkabkota>
+		<kddekon>2</kddekon>
+		<kdsoutput>001</kdsoutput>
+		<kdkmpnen>054</kdkmpnen>
+		<kdskmpnen>BA</kdskmpnen>
+		<urskmpnen>Honorarium Tugas Tambahan</urskmpnen>
+		<kdib>00</kdib>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_skmpnen>
+	<c_skmpnen>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>DK</kdprogram>
+		<kdgiat>7732</kdgiat>
+		<kdoutput>DBA</kdoutput>
+		<kdlokasi>05</kdlokasi>
+		<kdkabkota>51</kdkabkota>
+		<kddekon>2</kddekon>
+		<kdsoutput>001</kdsoutput>
+		<kdkmpnen>054</kdkmpnen>
+		<kdskmpnen>CA</kdskmpnen>
+		<urskmpnen>Kegiatan Kemahasiswaan</urskmpnen>
+		<kdib>00</kdib>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_skmpnen>
+	<c_skmpnen>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>DK</kdprogram>
+		<kdgiat>7732</kdgiat>
+		<kdoutput>DBA</kdoutput>
+		<kdlokasi>05</kdlokasi>
+		<kdkabkota>51</kdkabkota>
+		<kddekon>2</kddekon>
+		<kdsoutput>001</kdsoutput>
+		<kdkmpnen>054</kdkmpnen>
+		<kdskmpnen>CB</kdskmpnen>
+		<urskmpnen>Program Pembinaan Penalaran, Kreatifitas, dan Wirausaha 0000 - Pusat</urskmpnen>
+		<kdib>00</kdib>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_skmpnen>
+	<c_skmpnen>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>DK</kdprogram>
+		<kdgiat>7732</kdgiat>
+		<kdoutput>DBA</kdoutput>
+		<kdlokasi>05</kdlokasi>
+		<kdkabkota>51</kdkabkota>
+		<kddekon>2</kddekon>
+		<kdsoutput>001</kdsoutput>
+		<kdkmpnen>054</kdkmpnen>
+		<kdskmpnen>DA</kdskmpnen>
+		<urskmpnen>Operasional Kerjasama</urskmpnen>
+		<kdib>00</kdib>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_skmpnen>
+	<c_skmpnen>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>DK</kdprogram>
+		<kdgiat>7732</kdgiat>
+		<kdoutput>DBA</kdoutput>
+		<kdlokasi>05</kdlokasi>
+		<kdkabkota>51</kdkabkota>
+		<kddekon>2</kddekon>
+		<kdsoutput>001</kdsoutput>
+		<kdkmpnen>054</kdkmpnen>
+		<kdskmpnen>DB</kdskmpnen>
+		<urskmpnen>Kegiatan Unit Urusan Internasional</urskmpnen>
+		<kdib>00</kdib>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_skmpnen>
+	<c_skmpnen>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>DK</kdprogram>
+		<kdgiat>7732</kdgiat>
+		<kdoutput>DBA</kdoutput>
+		<kdlokasi>05</kdlokasi>
+		<kdkabkota>51</kdkabkota>
+		<kddekon>2</kddekon>
+		<kdsoutput>003</kdsoutput>
+		<kdkmpnen>051</kdkmpnen>
+		<kdskmpnen> A</kdskmpnen>
+		<urskmpnen>Kegiatan Penelitian</urskmpnen>
+		<kdib>00</kdib>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_skmpnen>
+	<c_skmpnen>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>DK</kdprogram>
+		<kdgiat>7732</kdgiat>
+		<kdoutput>DBA</kdoutput>
+		<kdlokasi>05</kdlokasi>
+		<kdkabkota>51</kdkabkota>
+		<kddekon>2</kddekon>
+		<kdsoutput>003</kdsoutput>
+		<kdkmpnen>051</kdkmpnen>
+		<kdskmpnen> B</kdskmpnen>
+		<urskmpnen>Publikasi Jurnal</urskmpnen>
+		<kdib>00</kdib>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_skmpnen>
+	<c_skmpnen>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>DK</kdprogram>
+		<kdgiat>7732</kdgiat>
+		<kdoutput>DBA</kdoutput>
+		<kdlokasi>05</kdlokasi>
+		<kdkabkota>51</kdkabkota>
+		<kddekon>2</kddekon>
+		<kdsoutput>003</kdsoutput>
+		<kdkmpnen>051</kdkmpnen>
+		<kdskmpnen> D</kdskmpnen>
+		<urskmpnen>Hak Kekayaan Intelektual</urskmpnen>
+		<kdib>00</kdib>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_skmpnen>
+	<c_skmpnen>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>DK</kdprogram>
+		<kdgiat>7732</kdgiat>
+		<kdoutput>DBA</kdoutput>
+		<kdlokasi>05</kdlokasi>
+		<kdkabkota>51</kdkabkota>
+		<kddekon>2</kddekon>
+		<kdsoutput>003</kdsoutput>
+		<kdkmpnen>051</kdkmpnen>
+		<kdskmpnen> E</kdskmpnen>
+		<urskmpnen>Seminar Internasional IES</urskmpnen>
+		<kdib>00</kdib>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_skmpnen>
+	<c_skmpnen>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>DK</kdprogram>
+		<kdgiat>7732</kdgiat>
+		<kdoutput>DBA</kdoutput>
+		<kdlokasi>05</kdlokasi>
+		<kdkabkota>51</kdkabkota>
+		<kddekon>2</kddekon>
+		<kdsoutput>003</kdsoutput>
+		<kdkmpnen>052</kdkmpnen>
+		<kdskmpnen> A</kdskmpnen>
+		<urskmpnen>Kegiatan Pengabdian Masyarakat</urskmpnen>
+		<kdib>00</kdib>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_skmpnen>
+	<c_skmpnen>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>DK</kdprogram>
+		<kdgiat>7732</kdgiat>
+		<kdoutput>DBA</kdoutput>
+		<kdlokasi>05</kdlokasi>
+		<kdkabkota>51</kdkabkota>
+		<kddekon>2</kddekon>
+		<kdsoutput>002</kdsoutput>
+		<kdkmpnen>051</kdkmpnen>
+		<kdskmpnen> A</kdskmpnen>
+		<urskmpnen>Pengelolaan Administrasi Kantor</urskmpnen>
+		<kdib>00</kdib>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_skmpnen>
+	<c_skmpnen>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>DK</kdprogram>
+		<kdgiat>7732</kdgiat>
+		<kdoutput>DBA</kdoutput>
+		<kdlokasi>05</kdlokasi>
+		<kdkabkota>51</kdkabkota>
+		<kddekon>2</kddekon>
+		<kdsoutput>002</kdsoutput>
+		<kdkmpnen>051</kdkmpnen>
+		<kdskmpnen> B</kdskmpnen>
+		<urskmpnen>Kegiatan Perencanaan Anggaran dan Program Kerja</urskmpnen>
+		<kdib>00</kdib>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_skmpnen>
+	<c_skmpnen>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>DK</kdprogram>
+		<kdgiat>7732</kdgiat>
+		<kdoutput>DBA</kdoutput>
+		<kdlokasi>05</kdlokasi>
+		<kdkabkota>51</kdkabkota>
+		<kddekon>2</kddekon>
+		<kdsoutput>002</kdsoutput>
+		<kdkmpnen>051</kdkmpnen>
+		<kdskmpnen> C</kdskmpnen>
+		<urskmpnen>Kegiatan Implementasi BLU</urskmpnen>
+		<kdib>00</kdib>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_skmpnen>
+	<c_skmpnen>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>DK</kdprogram>
+		<kdgiat>7732</kdgiat>
+		<kdoutput>DBA</kdoutput>
+		<kdlokasi>05</kdlokasi>
+		<kdkabkota>51</kdkabkota>
+		<kddekon>2</kddekon>
+		<kdsoutput>002</kdsoutput>
+		<kdkmpnen>051</kdkmpnen>
+		<kdskmpnen> D</kdskmpnen>
+		<urskmpnen>Pengawasan dan Zona Integritas</urskmpnen>
+		<kdib>00</kdib>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_skmpnen>
+	<c_skmpnen>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>DK</kdprogram>
+		<kdgiat>7732</kdgiat>
+		<kdoutput>DBA</kdoutput>
+		<kdlokasi>05</kdlokasi>
+		<kdkabkota>51</kdkabkota>
+		<kddekon>2</kddekon>
+		<kdsoutput>002</kdsoutput>
+		<kdkmpnen>051</kdkmpnen>
+		<kdskmpnen> E</kdskmpnen>
+		<urskmpnen>Administrasi Kepegawaian</urskmpnen>
+		<kdib>00</kdib>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_skmpnen>
+	<c_skmpnen>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>DK</kdprogram>
+		<kdgiat>7732</kdgiat>
+		<kdoutput>DBA</kdoutput>
+		<kdlokasi>05</kdlokasi>
+		<kdkabkota>51</kdkabkota>
+		<kddekon>2</kddekon>
+		<kdsoutput>002</kdsoutput>
+		<kdkmpnen>051</kdkmpnen>
+		<kdskmpnen> F</kdskmpnen>
+		<urskmpnen>Sertifikasi dan Kalibrasi Laboratorium</urskmpnen>
+		<kdib>00</kdib>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_skmpnen>
+	<c_skmpnen>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>DK</kdprogram>
+		<kdgiat>7732</kdgiat>
+		<kdoutput>DBA</kdoutput>
+		<kdlokasi>05</kdlokasi>
+		<kdkabkota>51</kdkabkota>
+		<kddekon>2</kddekon>
+		<kdsoutput>002</kdsoutput>
+		<kdkmpnen>053</kdkmpnen>
+		<kdskmpnen> A</kdskmpnen>
+		<urskmpnen>Seminar/Pelatihan/Workshop Penjaminan Mutu Kelembagaan/Organisasi</urskmpnen>
+		<kdib>00</kdib>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_skmpnen>
+	<c_skmpnen>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>DK</kdprogram>
+		<kdgiat>7732</kdgiat>
+		<kdoutput>DBA</kdoutput>
+		<kdlokasi>05</kdlokasi>
+		<kdkabkota>51</kdkabkota>
+		<kddekon>2</kddekon>
+		<kdsoutput>002</kdsoutput>
+		<kdkmpnen>053</kdkmpnen>
+		<kdskmpnen> B</kdskmpnen>
+		<urskmpnen>Pengembangan Mutu SDM Tenaga Kependidikan</urskmpnen>
+		<kdib>00</kdib>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_skmpnen>
+	<c_skmpnen>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>DK</kdprogram>
+		<kdgiat>7732</kdgiat>
+		<kdoutput>DBA</kdoutput>
+		<kdlokasi>05</kdlokasi>
+		<kdkabkota>51</kdkabkota>
+		<kddekon>2</kddekon>
+		<kdsoutput>002</kdsoutput>
+		<kdkmpnen>053</kdkmpnen>
+		<kdskmpnen> C</kdskmpnen>
+		<urskmpnen>Penyusunan Dokumen/Laporan Sistem Tata Kelola dan Kelembagaan</urskmpnen>
+		<kdib>00</kdib>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_skmpnen>
+	<c_skmpnen>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>WA</kdprogram>
+		<kdgiat>7734</kdgiat>
+		<kdoutput>EBA</kdoutput>
+		<kdlokasi>05</kdlokasi>
+		<kdkabkota>51</kdkabkota>
+		<kddekon>2</kddekon>
+		<kdsoutput>994</kdsoutput>
+		<kdkmpnen>001</kdkmpnen>
+		<kdskmpnen> A</kdskmpnen>
+		<urskmpnen>Pembayaran Gaji dan Tunjangan PNS/CPNS</urskmpnen>
+		<kdib>00</kdib>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_skmpnen>
+	<c_skmpnen>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>WA</kdprogram>
+		<kdgiat>7734</kdgiat>
+		<kdoutput>EBA</kdoutput>
+		<kdlokasi>05</kdlokasi>
+		<kdkabkota>51</kdkabkota>
+		<kddekon>2</kddekon>
+		<kdsoutput>994</kdsoutput>
+		<kdkmpnen>001</kdkmpnen>
+		<kdskmpnen> B</kdskmpnen>
+		<urskmpnen>Pembayaran Gaji dan Tunjangan PPPK</urskmpnen>
+		<kdib>00</kdib>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_skmpnen>
+	<c_skmpnen>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>WA</kdprogram>
+		<kdgiat>7734</kdgiat>
+		<kdoutput>EBA</kdoutput>
+		<kdlokasi>05</kdlokasi>
+		<kdkabkota>51</kdkabkota>
+		<kddekon>2</kddekon>
+		<kdsoutput>994</kdsoutput>
+		<kdkmpnen>001</kdkmpnen>
+		<kdskmpnen> C</kdskmpnen>
+		<urskmpnen>Tunjangan Kinerja Dosen ASN</urskmpnen>
+		<kdib>00</kdib>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_skmpnen>
+	<c_skmpnen>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>WA</kdprogram>
+		<kdgiat>7734</kdgiat>
+		<kdoutput>EBA</kdoutput>
+		<kdlokasi>05</kdlokasi>
+		<kdkabkota>51</kdkabkota>
+		<kddekon>2</kddekon>
+		<kdsoutput>994</kdsoutput>
+		<kdkmpnen>002</kdkmpnen>
+		<kdskmpnen> A</kdskmpnen>
+		<urskmpnen>PERAWATAN GEDUNG KAMPUS</urskmpnen>
+		<kdib>00</kdib>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_skmpnen>
+	<c_skmpnen>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>WA</kdprogram>
+		<kdgiat>7734</kdgiat>
+		<kdoutput>EBA</kdoutput>
+		<kdlokasi>05</kdlokasi>
+		<kdkabkota>51</kdkabkota>
+		<kddekon>2</kddekon>
+		<kdsoutput>994</kdsoutput>
+		<kdkmpnen>002</kdkmpnen>
+		<kdskmpnen> B</kdskmpnen>
+		<urskmpnen>PERBAIKAN PERALATAN KANTOR</urskmpnen>
+		<kdib>00</kdib>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_skmpnen>
+	<c_skmpnen>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>WA</kdprogram>
+		<kdgiat>7734</kdgiat>
+		<kdoutput>EBA</kdoutput>
+		<kdlokasi>05</kdlokasi>
+		<kdkabkota>51</kdkabkota>
+		<kddekon>2</kddekon>
+		<kdsoutput>994</kdsoutput>
+		<kdkmpnen>002</kdkmpnen>
+		<kdskmpnen> C</kdskmpnen>
+		<urskmpnen>OPERASIONAL PERKANTORAN</urskmpnen>
+		<kdib>00</kdib>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_skmpnen>
+	<c_skmpnen>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>WA</kdprogram>
+		<kdgiat>7734</kdgiat>
+		<kdoutput>EBA</kdoutput>
+		<kdlokasi>05</kdlokasi>
+		<kdkabkota>51</kdkabkota>
+		<kddekon>2</kddekon>
+		<kdsoutput>994</kdsoutput>
+		<kdkmpnen>002</kdkmpnen>
+		<kdskmpnen> F</kdskmpnen>
+		<urskmpnen>PERTEMUAN/JAMUAN TAMU</urskmpnen>
+		<kdib>00</kdib>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_skmpnen>
+	<c_skmpnen>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>WA</kdprogram>
+		<kdgiat>7734</kdgiat>
+		<kdoutput>EBA</kdoutput>
+		<kdlokasi>05</kdlokasi>
+		<kdkabkota>51</kdkabkota>
+		<kddekon>2</kddekon>
+		<kdsoutput>994</kdsoutput>
+		<kdkmpnen>002</kdkmpnen>
+		<kdskmpnen> G</kdskmpnen>
+		<urskmpnen>PERAWATAN KENDARAAN BERMOTOR</urskmpnen>
+		<kdib>00</kdib>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_skmpnen>
+	<c_skmpnen>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>WA</kdprogram>
+		<kdgiat>7734</kdgiat>
+		<kdoutput>EBA</kdoutput>
+		<kdlokasi>05</kdlokasi>
+		<kdkabkota>51</kdkabkota>
+		<kddekon>2</kddekon>
+		<kdsoutput>994</kdsoutput>
+		<kdkmpnen>002</kdkmpnen>
+		<kdskmpnen> H</kdskmpnen>
+		<urskmpnen>LANGGANAN INTERNET</urskmpnen>
+		<kdib>00</kdib>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_skmpnen>
+	<c_skmpnen>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>WA</kdprogram>
+		<kdgiat>7734</kdgiat>
+		<kdoutput>EBA</kdoutput>
+		<kdlokasi>05</kdlokasi>
+		<kdkabkota>51</kdkabkota>
+		<kddekon>2</kddekon>
+		<kdsoutput>994</kdsoutput>
+		<kdkmpnen>002</kdkmpnen>
+		<kdskmpnen> I</kdskmpnen>
+		<urskmpnen>LANGANAN DAYA DAN JASA</urskmpnen>
+		<kdib>00</kdib>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_skmpnen>
+	<c_skmpnen>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>WA</kdprogram>
+		<kdgiat>7734</kdgiat>
+		<kdoutput>EBA</kdoutput>
+		<kdlokasi>05</kdlokasi>
+		<kdkabkota>51</kdkabkota>
+		<kddekon>2</kddekon>
+		<kdsoutput>Z07</kdsoutput>
+		<kdkmpnen>051</kdkmpnen>
+		<kdskmpnen> A</kdskmpnen>
+		<urskmpnen>Koordinasi Pengelolaan BMN PSDKU Lamongan dan Sumenep</urskmpnen>
+		<kdib>00</kdib>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_skmpnen>
+	<c_skmpnen>
+		<thang>2026</thang>
+		<kdjendok>01</kdjendok>
+		<kdsatker>693472</kdsatker>
+		<kddept>139</kddept>
+		<kdunit>03</kdunit>
+		<kdprogram>DK</kdprogram>
+		<kdgiat>7732</kdgiat>
+		<kdoutput>DBA</kdoutput>
+		<kdlokasi>05</kdlokasi>
+		<kdkabkota>51</kdkabkota>
+		<kddekon>2</kddekon>
+		<kdsoutput>003</kdsoutput>
+		<kdkmpnen>051</kdkmpnen>
+		<kdskmpnen> C</kdskmpnen>
+		<urskmpnen>Pengelolaan Jurnal Nasional Terkaredistasi EMITTER</urskmpnen>
+		<kdib>00</kdib>
+		<levelrev></levelrev>
+		<revrkaklke></revrkaklke>
+		<revdipake></revdipake>
+	</c_skmpnen>
+</VFPData>
